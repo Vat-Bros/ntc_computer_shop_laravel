@@ -14,7 +14,7 @@
 
 </div>
 
-NTC Computer Shop is a responsive, bilingual storefront built with Laravel, Inertia.js, and React. Its catalog is stored in MySQL, with Vite powering the frontend assets.
+NTC Computer Shop is a responsive, bilingual storefront built with Laravel, Inertia.js, and React. Its catalog is stored in relational MySQL tables, with Vite powering the frontend assets.
 
 ## 🧭 Contents
 
@@ -124,7 +124,7 @@ The [Laravel CI workflow](https://github.com/Vat-Bros/ntc_computer_shop_laravel/
 
 ## 🗂️ Catalog data
 
-The storefront reads its product, language, and PC build data from the `storefront_catalogs` MySQL table. On first setup, `StorefrontCatalogSeeder` imports the initial catalog from [`resources/data/storefront-data.json`](resources/data/storefront-data.json) into a MySQL JSON column. The JSON file is kept as the initial seed source; once the database row exists, running the seeder again leaves the database catalog unchanged.
+The storefront reads catalog data from normalized MySQL tables: `products`, `product_categories`, `product_translations`, `product_variants`, `product_specifications`, `product_gallery_images`, and `pc_builds` with their ordered parts. The `storefront_translations` table holds the English and Khmer interface text. On first setup, `StorefrontCatalogSeeder` imports the initial data from [`resources/data/storefront-data.json`](resources/data/storefront-data.json); later seed runs leave existing catalog records unchanged. Upgrading from the previous JSON-backed schema migrates its saved catalog into these tables.
 
 ## 📁 Project structure
 

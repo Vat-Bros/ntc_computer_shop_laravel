@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\StorefrontCatalog;
+use App\Support\StorefrontCatalogData;
 use Inertia\Inertia;
 use Inertia\Response;
 use RuntimeException;
@@ -10,13 +10,13 @@ use UnexpectedValueException;
 
 class StorefrontController extends Controller
 {
-    public function __invoke(): Response
+    public function __invoke(StorefrontCatalogData $catalogData): Response
     {
-        $storefrontData = StorefrontCatalog::query()->find(1)?->payload;
+        $storefrontData = $catalogData->toArray();
 
-        if ($storefrontData === null) {
+        if ($storefrontData['CATALOG'] === []) {
             throw new RuntimeException(
-                'The storefront catalog is missing. Run "php artisan db:seed --class=StorefrontCatalogSeeder".',
+                'The storefront catalog is missing. Run "php artisan db:seed".',
             );
         }
 
