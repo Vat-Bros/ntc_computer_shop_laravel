@@ -1,24 +1,46 @@
-# NTC Computer Shop
+<div align="center">
 
-A Laravel-powered storefront for NTC Computer Shop. The homepage is rendered with Blade, while the catalog interactions and styling are bundled with Vite.
+# 🖥️ NTC Computer Shop
 
-## Features
+### A modern storefront for computers, components, and accessories
 
-- Product catalog and PC build information from a JSON data file
-- Bilingual storefront content
-- Catalog search, product galleries, and PC build selection
-- Responsive storefront sections for products, store information, and contact details
+[![Laravel CI](https://github.com/Vat-Bros/ntc_computer_shop_laravel/actions/workflows/laravel.yml/badge.svg)](https://github.com/Vat-Bros/ntc_computer_shop_laravel/actions/workflows/laravel.yml)
+![Laravel 13](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
+![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777BB4?logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-20.19%2B%20or%2022.12%2B-339933?logo=nodedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 
-## Requirements
+</div>
 
-- PHP 8.4.1 or later, with the `fileinfo` and `pdo_mysql` extensions
-- Composer
+NTC Computer Shop is a responsive, bilingual storefront built with Laravel and Blade. Its catalog and PC build data are maintained in JSON, with Vite powering the frontend assets.
+
+## ✨ Features
+
+- 🌐 Bilingual storefront content
+- 🛍️ Product catalog with search and image galleries
+- 🧩 PC build selection and product information
+- 📱 Responsive layout for desktop and mobile
+- ⚡ Vite-powered frontend development and production builds
+
+## 🧰 Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Application | Laravel 13, PHP 8.4+ |
+| Views | Blade |
+| Frontend | JavaScript, CSS, Vite 8 |
+| Database | MySQL |
+
+## 🚀 Get started
+
+### Requirements
+
+- PHP 8.4.1+ with the `fileinfo` and `pdo_mysql` extensions
+- [Composer](https://getcomposer.org/)
 - Node.js 20.19+ or 22.12+, with npm
 - MySQL
 
-## Set up locally
-
-Install the PHP and JavaScript dependencies, create your local environment file, and generate an application key:
+### Install
 
 ```sh
 composer install
@@ -28,11 +50,11 @@ npm ci
 npm run build
 ```
 
-In PowerShell, `cp` also works as an alias for `Copy-Item`.
+In PowerShell, `cp` is an alias for `Copy-Item`.
 
-### Configure the database
+### Configure MySQL
 
-Create a MySQL database named `ntc_computer_shop`. Update these values in `.env` if your local MySQL settings differ:
+Create a database named `ntc_computer_shop`, then update the database values in `.env` as needed:
 
 ```env
 DB_CONNECTION=mysql
@@ -43,49 +65,47 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Run the database migrations:
+Apply migrations:
 
 ```sh
 php artisan migrate
 ```
 
-### Start the app
+### Run locally
 
 ```sh
 php artisan serve
 ```
 
-Open the local URL printed by Artisan, usually `http://127.0.0.1:8000`. To work on the frontend with Vite hot reload, run this in a second terminal:
+Visit the URL printed by Artisan, usually `http://127.0.0.1:8000`. For frontend hot reload, run `npm run dev` in a second terminal.
 
-```sh
-npm run dev
-```
+## 🧪 Tests and builds
 
-## Tests and assets
-
-Run the Laravel test suite with:
+Run the Laravel test suite:
 
 ```sh
 composer test
 ```
 
-Build production frontend assets with:
+Build optimized frontend assets:
 
 ```sh
 npm run build
 ```
 
-## Project structure
+The [Laravel CI workflow](https://github.com/Vat-Bros/ntc_computer_shop_laravel/actions/workflows/laravel.yml) builds the frontend and runs tests on pushes and pull requests to `main`.
 
-| Path | Purpose |
+## 📁 Project structure
+
+| Path | Description |
 | --- | --- |
 | `routes/web.php` | Web routes |
-| `app/Http/Controllers/StorefrontController.php` | Loads the catalog and prepares storefront category data |
-| `resources/views/storefront/` | Blade storefront page and sections |
+| `app/Http/Controllers/StorefrontController.php` | Loads catalog data and prepares category information |
+| `resources/views/storefront/` | Storefront page and Blade sections |
 | `resources/data/storefront-data.json` | Product and PC build catalog |
 | `resources/js/storefront.js` | Storefront interactions |
 | `resources/css/global.css` | Storefront styles |
 
-## Deployment
+## 🌍 Deployment
 
-This is a Laravel application and needs hosting that supports PHP; it is not a static GitHub Pages site. The GitHub Actions workflow runs the frontend build and Laravel tests on pushes and pull requests to `main`.
+This project requires hosting that supports PHP and Laravel. It is not a static GitHub Pages site.
