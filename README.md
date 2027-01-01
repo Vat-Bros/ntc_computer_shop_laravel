@@ -14,13 +14,36 @@
 
 NTC Computer Shop is a responsive, bilingual storefront built with Laravel and Blade. Its catalog and PC build data are maintained in JSON, with Vite powering the frontend assets.
 
+## 🧭 Contents
+
+- [Features](#-features)
+- [Tech stack](#-tech-stack)
+- [Get started](#-get-started)
+- [Tests and builds](#-tests-and-builds)
+- [Catalog data](#-catalog-data)
+- [Project structure](#-project-structure)
+- [Deployment](#-deployment)
+
 ## ✨ Features
 
-- 🌐 Bilingual storefront content
-- 🛍️ Product catalog with search and image galleries
-- 🧩 PC build selection and product information
+- 🇰🇭 / 🇬🇧 Switch between Khmer and English; remember the selected language in the browser
+- 🔎 Search the product catalog
+- 🛍️ Browse product details and image galleries
+- 🧩 Explore PC build options and product information
 - 📱 Responsive layout for desktop and mobile
 - ⚡ Vite-powered frontend development and production builds
+
+## 🏗️ How it works
+
+```mermaid
+flowchart LR
+    Visitor --> Route["Laravel route"]
+    Route --> Controller["StorefrontController"]
+    Controller --> Data["storefront-data.json"]
+    Controller --> Blade["Blade storefront"]
+    Assets["Vite CSS and JavaScript"] --> Blade
+    Data --> Browser["Interactive catalog"]
+```
 
 ## 🧰 Tech stack
 
@@ -95,6 +118,10 @@ npm run build
 
 The [Laravel CI workflow](https://github.com/Vat-Bros/ntc_computer_shop_laravel/actions/workflows/laravel.yml) builds the frontend and runs tests on pushes and pull requests to `main`.
 
+## 🗂️ Catalog data
+
+Product and PC build content lives in [`resources/data/storefront-data.json`](resources/data/storefront-data.json). The frontend imports this file through Vite. Update the JSON to change catalog content, then run `npm run build` to generate production assets.
+
 ## 📁 Project structure
 
 | Path | Description |
@@ -108,4 +135,22 @@ The [Laravel CI workflow](https://github.com/Vat-Bros/ntc_computer_shop_laravel/
 
 ## 🌍 Deployment
 
-This project requires hosting that supports PHP and Laravel. It is not a static GitHub Pages site.
+This project requires hosting that supports PHP and Laravel. It is not a static GitHub Pages site. For a production deployment:
+
+1. Configure the host to serve Laravel from the `public/` directory.
+2. Set production environment values, including `APP_ENV=production`, `APP_DEBUG=false`, a secure `APP_KEY`, and the database connection.
+3. Install production dependencies and build frontend assets:
+
+   ```sh
+   composer install --no-dev --optimize-autoloader
+   npm ci
+   npm run build
+   ```
+
+4. Run database migrations as part of your deployment process:
+
+   ```sh
+   php artisan migrate --force
+   ```
+
+The GitHub Actions workflow verifies builds and tests; it does not deploy the application.
