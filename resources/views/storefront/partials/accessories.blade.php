@@ -1,0 +1,25 @@
+<section id="acc">
+    <div class="wrap">
+        <h2 data-i="acc_h"></h2>
+        <p class="sub" data-i="acc_sub"></p>
+        <input class="search" id="q" type="search" autocomplete="off">
+        <p class="nores" id="nores" hidden></p>
+        <div class="grid">
+            @foreach ($categories as $category)
+                <div class="item">
+                    <div class="pic">
+                        <img src="{{ $category['image'] }}" alt="" loading="lazy">
+                    </div>
+                    <div class="info">
+                        <h3 data-i="{{ $category['nameKey'] }}"></h3>
+                        <p data-i="{{ $category['descriptionKey'] }}"></p>
+                        <span class="price">
+                            <span data-i="from"></span> ${{ $category['price'] }}
+                        </span>
+                    </div>
+                </div>
+            @endforeach
+        </div>
+        <div class="cgrid" id="search-results" hidden></div>
+    </div>
+</section>

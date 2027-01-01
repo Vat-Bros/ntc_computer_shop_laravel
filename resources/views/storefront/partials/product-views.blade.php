@@ -1,0 +1,15 @@
+<div class="wrap" id="allview" hidden>
+    <a id="back" href="#top" data-i="back"></a>
+    <h2 data-i="all_h"></h2>
+    <input class="search" id="all-q" type="search" autocomplete="off">
+    <p class="nores" id="all-nores" data-i="nores" hidden></p>
+    <div id="alllist"></div>
+</div>
+<div class="wrap" id="catview" hidden>
+    <a id="cback" href="#acc" data-i="back"></a>
+    <h2 id="cath"></h2>
+    <div class="cgrid" id="catlist"></div>
+</div>
+<div class="ov" id="ov" hidden>
+    <div class="box" role="dialog" aria-modal="true" id="box"></div>
+</div>

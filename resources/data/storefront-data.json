@@ -1,0 +1,1065 @@
+{
+  "T": {
+    "km": {
+      "title": "NTC COMPUTER – កុំព្យូទ័រ PC និង Accessories",
+      "nav_why": "ហេតុអ្វីយើង",
+      "nav_visit": "មកហាង",
+      "h1": "កុំព្យូទ័រ PC ដំឡើង និងតេស្តនៅក្នុងហាងរបស់យើង។",
+      "lead": "ជ្រើសរើស PC ដែលមានស្រាប់ ឬប្រាប់យើងពីថវិការបស់អ្នក។ យើងដំឡើង តេស្ត និងផ្តល់កាតធានាក្នុងថ្ងៃតែមួយ។",
+      "btn_see": "មើល PC ទាំងអស់",
+      "btn_visit": "មកកាន់ហាង",
+      "tab_office": "ការិយាល័យ",
+      "tab_editing": "កាត់តវីដេអូ",
+      "total": "សរុប",
+      "acc_sub": "គ្រប់យ៉ាងដែលអ្នកត្រូវការ ដើម្បីរៀបចំតុការងារឱ្យពេញលេញ។",
+      "acc_h": "គ្រឿងបន្ថែម",
+      "nav_pc": "PC",
+      "nav_accessories": "គ្រឿងបន្ថែម",
+      "from": "ចាប់ពី",
+      "n1": "ក្តារចុច Keyboard",
+      "d1": "Membrane និង Mechanical",
+      "n2": "ម៉ៅស៍ Mouse",
+      "d2": "មានខ្សែ ឥតខ្សែ និង Gaming",
+      "n3": "អេក្រង់ Monitor",
+      "d3": "22\" ដល់ 32\" និង 75Hz ដល់ 165Hz",
+      "n4": "កាសស្តាប់ Headset",
+      "d4": "មាន Microphone",
+      "n5": "RAM",
+      "d5": "អង្គចងចាំសម្រាប់ PC",
+      "n6": "SSD",
+      "d6": "ឧបករណ៍ផ្ទុក និងល្បឿន System",
+      "n7": "CPU",
+      "d7": "Processors សម្រាប់ PC",
+      "n8": "GPU",
+      "d8": "Graphics cards សម្រាប់ Gaming និង Editing",
+      "n9": "សេវាជួសជុល",
+      "d9": "សម្អាត ដំឡើង Windows និង Upgrade",
+      "why_h": "ហេតុអ្វីបានជាទិញនៅទីនេះ",
+      "why_sub": "ច្បាប់សាមញ្ញដែលយើងអនុវត្តគ្រប់ការលក់។",
+      "f1h": "តេស្តមុនបង់ប្រាក់",
+      "f1p": "គ្រប់ PC ត្រូវបាន stress test។ អ្នកឃើញវា boot មុនយកទៅផ្ទះ។",
+      "f2h": "ធានាគ្រឿងបន្លាស់",
+      "f2p": "រហូតដល់ 12 ខែលើ PC និងគ្រឿងសំខាន់ៗ។ យកកាតធានាមក យើងដោះស្រាយឱ្យ។",
+      "f3h": "ដំបូន្មានស្មោះត្រង់",
+      "f3p": "ប្រាប់យើងពីអ្វីដែលអ្នកធ្វើលើ PC។ យើងណែនាំអ្វីដែលអ្នកត្រូវការ មិនមែនគ្រឿងថ្លៃបំផុតទេ។",
+      "visit_h": "មកកាន់ហាង",
+      "visit_sub": "មកផ្ទាល់ ឬផ្ញើថវិការបស់អ្នកមកយើងជាមុន។",
+      "visit_telegram_message": "សួស្តី! ខ្ញុំចង់សាកសួរអំពីផលិតផល និងសេវាកម្មរបស់ហាង។",
+      "call": "ទូរស័ព្ទ",
+      "addr_l": "អាសយដ្ឋាន",
+      "addr": "ផ្ផ្លូវ 06 ឃុំអូរអំបិល ក្រុងសិរីសោភ័ណ ខេត្តបន្ទាយមានជ័យ",
+      "hours_l": "ម៉ោងបើក",
+      "hours": "រាល់ថ្ងៃ ម៉ោង 7:30 ព្រឹក ដល់ 6:00 ល្ងាច",
+      "phone_l": "ទូរស័ព្ទ / Telegram",
+      "pay_l": "វិធីបង់ប្រាក់",
+      "pay": "សាច់ប្រាក់, KHQR",
+      "foot": "© 2026 NTC COMPUTER។ តម្លៃជាដុល្លារអាមេរិក និងអាចផ្លាស់ប្តូរបាន។",
+      "igpu": "ភ្ជាប់មកជាមួយ CPU",
+      "btn": "English",
+      "more": "ចុចមើលផលិតផលបន្ថែម →",
+      "nav_all": "ផលិតផលទាំងអស់",
+      "back": "← ត្រឡប់ទៅហាង",
+      "t0": "មូលដ្ឋាន",
+      "t1": "និយម",
+      "t2": "កម្រិតខ្ពស់",
+      "warr": "ធានា 12 ខែ",
+      "warr2": "ធានាការងារ 30 ថ្ងៃ",
+      "all_h": "ផលិតផលទាំងអស់",
+      "all_ph": "ស្វែងរកផលិតផលទាំងអស់ (ឧ. ម៉ៅស៍, SSD, RAM)",
+      "close": "បិទ",
+      "ask": "សួរតម្លៃតាម Telegram",
+      "ph": "ស្វែងរក Accessories (ឧ. ម៉ៅស៍, SSD, monitor)",
+      "nores": "រកមិនឃើញផលិតផលទេ។ សូមសាកល្បងពាក្យផ្សេង ឬទូរស័ព្ទមកយើង។",
+      "condition_new": "ថ្មី",
+      "condition_second_hand": "មួយទឹក"
+    },
+    "en": {
+      "title": "NTC COMPUTER – Desktop PCs & Accessories",
+      "nav_why": "Why us",
+      "nav_visit": "Visit",
+      "h1": "Desktop PCs, built and tested in our shop.",
+      "lead": "Choose a ready-made PC or tell us your budget. We assemble it, test it, and give you a warranty card the same day.",
+      "btn_see": "See PC builds",
+      "btn_visit": "Visit the shop",
+      "tab_office": "Office",
+      "tab_editing": "Editing",
+      "total": "Total",
+      "acc_sub": "Everything you need to finish your setup.",
+      "acc_h": "Accessories",
+      "nav_pc": "PC",
+      "nav_accessories": "Accessories",
+      "from": "from",
+      "n1": "Keyboards",
+      "d1": "Membrane and mechanical",
+      "n2": "Mouse",
+      "d2": "Wired, wireless, gaming",
+      "n3": "Monitors",
+      "d3": "22\" to 32\", 75Hz to 165Hz",
+      "n4": "Headsets",
+      "d4": "With microphone",
+      "n5": "RAM",
+      "d5": "Desktop memory",
+      "n6": "SSD",
+      "d6": "Storage and faster boot drives",
+      "n7": "CPU",
+      "d7": "Processors for desktop PCs",
+      "n8": "GPU",
+      "d8": "Graphics cards for gaming and editing",
+      "n9": "Repair service",
+      "d9": "Cleaning, Windows, upgrades",
+      "why_h": "Why buy here",
+      "why_sub": "Simple rules we follow on every sale.",
+      "f1h": "Tested before you pay",
+      "f1p": "Every PC runs a stress test. You see it boot before you take it home.",
+      "f2h": "Warranty on parts",
+      "f2p": "Up to 12 months on PCs and main parts. Bring the card, we handle the claim.",
+      "f3h": "Honest advice",
+      "f3p": "Tell us what you do on your PC. We recommend what you need, not the most expensive part.",
+      "visit_h": "Visit the shop",
+      "visit_sub": "Walk in, or message us your budget first.",
+      "visit_telegram_message": "Hello! I'd like to ask about your products and services.",
+      "call": "Call us",
+      "addr_l": "Address",
+      "addr": "Street 06, Ou Ambel, Serei Saophoan, Banteay Meanchey Province",
+      "hours_l": "Hours",
+      "hours": "Every day, 7:30 AM to 6:00 PM",
+      "phone_l": "Phone / Telegram",
+      "pay_l": "Payment",
+      "pay": "Cash, KHQR",
+      "foot": "© 2026 NTC COMPUTER. Prices in USD and may change.",
+      "igpu": "Integrated",
+      "btn": "ខ្មែរ",
+      "more": "Tap to see more →",
+      "nav_all": "All products",
+      "back": "← Back to shop",
+      "t0": "Basic",
+      "t1": "Popular",
+      "t2": "Premium",
+      "warr": "12-month warranty",
+      "warr2": "30-day work guarantee",
+      "all_h": "All products",
+      "all_ph": "Search all products (e.g. mouse, SSD, RAM)",
+      "close": "Close",
+      "ask": "Ask on Telegram",
+      "ph": "Search accessories (e.g. mouse, SSD, monitor)",
+      "nores": "No products found. Try another word, or call us.",
+      "condition_new": "New",
+      "condition_second_hand": "Second-hand"
+    }
+  },
+  "D": {
+    "office": {
+      "Case": "Mid-tower, PSU 450W",
+      "CPU": "Intel Core i3-12100",
+      "RAM": "8GB DDR4",
+      "Storage": "256GB SSD",
+      "Graphics": "@",
+      "t": 260
+    },
+    "gaming": {
+      "Case": "RGB mid-tower, PSU 650W",
+      "CPU": "AMD Ryzen 5 5600",
+      "RAM": "16GB DDR4",
+      "Storage": "512GB NVMe SSD",
+      "Graphics": "RTX 4060 8GB",
+      "t": 720
+    },
+    "editing": {
+      "Case": "Airflow tower, PSU 750W",
+      "CPU": "Intel Core i7-13700",
+      "RAM": "32GB DDR5",
+      "Storage": "1TB NVMe SSD",
+      "Graphics": "RTX 4060 Ti 8GB",
+      "t": 1150
+    }
+  },
+  "CATALOG": [
+    {
+      "category": "Keyboards",
+      "items": [
+        {
+          "sku": "KB-001",
+          "name": "Aula Box63",
+          "descKh": "ក្តារចុចទំហំតូច មានកន្លែងទ្រាកដៃ",
+          "descEn": "Compact keyboard with wrist rest",
+          "price": 8,
+          "image": "assets/aula-box63-1.webp",
+          "specs": [
+            "Compact layout",
+            "Dedicated function keys",
+            "Wrist rest included"
+          ],
+          "gallery": [
+            "assets/aula-box63-1.webp",
+            "assets/aula-box63-2.webp",
+            "assets/aula-box63-3.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "KB-002",
+          "name": "Logitech K400 Plus",
+          "descKh": "ក្តារចុចរួមបន្ទះ Touchpad 2.4GHz សម្រាប់ TV និង PC",
+          "descEn": "Wireless keyboard with built-in touchpad for TV and PC",
+          "price": 48,
+          "variants": [
+            {
+              "sku": "003144",
+              "color": "white",
+              "price": 48
+            },
+            {
+              "sku": "001488",
+              "color": "black",
+              "price": 48
+            }
+          ],
+          "image": "assets/logitech-k400-plus-white.webp",
+          "specs": [
+            "2.4GHz wireless",
+            "Built-in touchpad",
+            "Media and shortcut keys",
+            "Up to 10m wireless range",
+            "Full-size compact layout",
+            "Compatible with TV and PC"
+          ],
+          "gallery": [
+            "assets/logitech-k400-plus-white.webp",
+            "assets/logitech-k400-plus-black.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-30"
+        },
+        {
+          "sku": "004875",
+          "name": "Logitech MK545 Advanced",
+          "descKh": "បន្ដុចឥតខ្សែ Logitech MK545 ជាមួយម៉ៅស៍",
+          "descEn": "Logitech MK545 Advanced wireless keyboard and mouse combo",
+          "price": 50,
+          "image": "assets/logitech-mk545-1.webp",
+          "specs": [
+            "2.4GHz wireless",
+            "Full-size keyboard",
+            "Contoured wireless mouse",
+            "Programmable F-keys",
+            "Dedicated media controls",
+            "USB receiver included"
+          ],
+          "gallery": [
+            "assets/logitech-mk545-1.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "Mice",
+      "items": [
+        {
+          "sku": "05174",
+          "name": "Havit MS966WB",
+          "descKh": "មានខ្សែ USB, Bluetooth, Wireless",
+          "descEn": "Wired USB, Bluetooth, Wireless",
+          "price": 39,
+          "image": "assets/havit-ms966wb-1.webp",
+          "specs": [
+            "Wired USB connection",
+            "Bluetooth and 2.4GHz wireless modes",
+            "1000 DPI",
+            "Comfortable ambidextrous shape"
+          ],
+          "gallery": [
+            "assets/havit-ms966wb-1.webp",
+            "assets/havit-ms966wb-2.webp",
+            "assets/havit-ms966wb-3.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "005451",
+          "name": "Logitech G304",
+          "descKh": "ឥតខ្សែ LIGHTSPEED 2.4GHz, សេនស័រ HERO 12,000 DPI",
+          "descEn": "LIGHTSPEED Wireless, HERO Sensor, 12,000 DPI",
+          "price": 41,
+          "variants": [
+            {
+              "sku": "005451",
+              "price": 42            },
+            {
+              "sku": "005452",
+              "price": 42
+            },
+            {
+              "sku": "005453",
+              "price": 42
+            },
+                        {
+              "sku": "005454",
+              "price": 42
+            }
+          ],
+          "image": "assets/logitech-g304-1.webp",
+          "specs": [
+            "LIGHTSPEED 2.4GHz",
+            "12,000 DPI",
+            "6 programmable buttons",
+            "HERO sensor",
+            "Up to 250 hours battery life",
+            "1ms report rate"
+          ],
+          "gallery": [
+            "assets/logitech-g304-1.webp",
+            "assets/logitech-g304-2.webp",
+            "assets/logitech-g304-3.webp",
+            "assets/logitech-g304-4.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "M350S",
+          "name": "Logitech Pebble Mouse 2 M350s",
+          "descKh": "ម៉ៅស៍កម្រិតស្ងាត់ Pebble Mouse 2, ស៊េរី M350s",
+          "descEn": "Pebble Mouse 2 M350s silent wireless mouse",
+          "price": 27,
+          "variants": [
+            {
+              "sku": "005672",
+              "color": "rose",
+              "price": 27
+            },
+            {
+              "sku": "005671",
+              "color": "black",
+              "price": 27
+            }
+          ],
+          "image": "assets/logitech_m350s_rose.webp",
+          "specs": [
+            "Silent clicks",
+            "Wireless Bluetooth or Logi Bolt",
+            "Compact slim design",
+            "Ambidextrous layout",
+            "Silent touch scrolling"
+          ],
+          "gallery": [
+            "assets/logitech_m350s_rose.webp",
+            "assets/logitech_m350s_black.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-30"
+        },
+        {
+          "sku": "004528",
+          "name": "Logitech M650 Rose",
+          "descKh": "ម៉ៅស៍ Logitech M650 ពណ៌ Rose",
+          "descEn": "Logitech M650 wireless mouse in rose",
+          "price": 33,
+          "image": "assets/logitech-m650-rose.webp",
+          "specs": [
+            "Wireless 2.4GHz or Bluetooth",
+            "Silent Touch buttons",
+            "SmartWheel scrolling",
+            "Adjustable 400-4000 DPI",
+            "Up to 24-month battery life",
+            "Rose color"
+          ],
+          "gallery": [
+            "assets/logitech-m650-rose.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-30"
+        },
+        {
+          "sku": "M240-ROSE",
+          "name": "Logitech M240 Silent Rose",
+          "descKh": "ម៉ៅស៍ Logitech M240 Silent ពណ៌ Rose",
+          "descEn": "Logitech M240 Silent wireless mouse in rose",
+          "price": 22,
+          "image": "assets/logitech-m240-rose.webp",
+          "specs": [
+            "Silent touch",
+            "Wireless 2.4GHz",
+            "Compact design",
+            "Rose color",
+            "1000 DPI",
+            "Up to 18-month battery life",
+            "Up to 10m wireless range"
+          ],
+          "gallery": [
+            "assets/logitech-m240-rose.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "Monitors",
+      "items": [
+        {
+          "sku": "MN-001",
+          "name": "AOC 22B2HM",
+          "descKh": "អេក្រង់ការិយាល័យ",
+          "descEn": "Office display",
+          "price": 90,
+          "image": "assets/aoc-22b2hm-1.webp",
+          "specs": [
+            "21.5 inch VA Panel",
+            "1920x1080 (FHD)",
+            "75Hz, 4ms (GtG)",
+            "HDMI + VGA + Audio Out",
+            "Low Blue Mode",
+            "Flicker-Free technology",
+            "Anti-glare display"
+          ],
+          "gallery": [
+            "assets/aoc-22b2hm-1.webp",
+            "assets/aoc-22b2hm-2.webp",
+            "assets/aoc-22b2hm-3.webp",
+            "assets/aoc-22b2hm-4.webp"
+          ],
+          "condition": "second-hand",
+          "updatedAt": "2026-12-25"
+        },
+        {
+          "sku": "MN-001",
+          "name": "22\" 75Hz FHD",
+          "descKh": "អេក្រង់ការិយាល័យ",
+          "descEn": "Office display",
+          "price": 90,
+          "image": "assets/monitor-1.webp",
+          "specs": [
+            "22-inch display",
+            "1920x1080 Full HD",
+            "75Hz refresh rate",
+            "HDMI + VGA",
+            "Suitable for office and study",
+            "Second-hand condition"
+          ],
+          "gallery": [
+            "assets/mis-pro-mp223-1.webp",
+            "assets/mis-pro-mp223-2.webp",
+            "assets/mis-pro-mp223-3.webp",
+            "assets/mis-pro-mp223-4.webp"
+          ],
+          "condition": "second-hand",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "MN-ROG-XG27ACS",
+          "name": "ASUS ROG Strix XG27ACS",
+          "descKh": "អេក្រង់ Gaming ASUS ROG",
+          "descEn": "ASUS ROG Strix gaming monitor",
+          "price": 0,
+          "image": "assets/rog-strix-xg27acs-1.webp",
+          "specs": [
+            "27-inch Fast IPS panel",
+            "2560 x 1440 WQHD",
+            "180Hz refresh rate",
+            "1ms (GTG) response time",
+            "DisplayHDR 400",
+            "USB-C with 65W Power Delivery",
+            "HDMI 2.0 + DisplayPort 1.4",
+            "G-SYNC Compatible",
+            "ELMB SYNC",
+            "Built-in speakers"
+          ],
+          "gallery": [
+            "assets/rog-strix-xg27acs-1.webp",
+            "assets/rog-strix-xg27acs-2.webp",
+            "assets/rog-strix-xg27acs-3.webp",
+            "assets/rog-strix-xg27acs-4.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "Headsets",
+      "items": [
+        {
+          "sku": "005876",
+          "name": "Aula G7 Pro",
+          "descKh": "មាន Mic, USB",
+          "descEn": "With mic, USB",
+          "price": 33,
+          "image": "assets/aula-g7-pro-1.webp",
+          "specs": [
+            "USB plug",
+            "Adjustable mic",
+            "Padded ear cups"
+          ],
+          "gallery": [
+            "assets/aula-g7-pro-1.webp",
+            "assets/aula-g7-pro-2.webp",
+            "assets/aula-g7-pro-3.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "005874",
+          "name": "Aula S608",
+          "descKh": "កាស Gaming RGB មាន Mic និង USB",
+          "descEn": "RGB gaming headset with microphone and USB",
+          "price": 15,
+          "image": "assets/aula-s608-1.webp",
+          "specs": [
+            "RGB lighting",
+            "Adjustable microphone",
+            "USB plug",
+            "Gaming headset",
+            "Over-ear ear cushions",
+            "In-line controls"
+          ],
+          "gallery": [
+            "assets/aula-s608-1.webp",
+            "assets/aula-s608-2.webp",
+            "assets/aula-s608-3.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-31"
+        },
+        {
+          "sku": "003722",
+          "name": "Fantech HG11 Rose",
+          "descKh": "កាស Gaming ពណ៌ Rose មាន Mic",
+          "descEn": "Rose gaming headset with microphone",
+          "price": 39,
+          "image": "assets/fantech-hg11-rose.webp",
+          "specs": [
+            "Gaming headset",
+            "Adjustable microphone",
+            "Comfortable ear cushions",
+            "Rose color",
+            "Wired USB connection",
+            "LED lighting"
+          ],
+          "gallery": [
+            "assets/fantech-hg11-rose.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-31"
+        },
+        {
+          "sku": "HS-007",
+          "name": "Corsair HS80 RGB Wireless",
+          "descKh": "ឥតខ្សែ 2.4GHz, សំឡេង Dolby Atmos, Mic ច្បាស់",
+          "descEn": "Wireless 2.4GHz, Dolby Atmos spatial audio, broadcast-grade mic",
+          "price": 129,
+          "image": "assets/corsair-hs80-1.webp",
+          "specs": [
+            "Wireless 2.4GHz",
+            "Dolby Atmos",
+            "Memory foam ear pads",
+            "Broadcast-quality flip-to-mute microphone",
+            "50mm Neodymium drivers",
+            "Up to 60 feet wireless range"
+          ],
+          "gallery": [
+            "assets/corsair-hs80-1.webp",
+            "assets/corsair-hs80-2.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-24"
+        },
+        {
+          "sku": "HS-008",
+          "name": "Astro A50 X Wireless",
+          "descKh": "ឥតខ្សែ LIGHTSPEED ជាមួយ Base Station, គាំទ្រ PC/PS5/Xbox",
+          "descEn": "LIGHTSPEED Wireless with HDMI Base Station, multi-platform",
+          "price": 379,
+          "image": "assets/astro-a50x-1.webp",
+          "specs": [
+            "LIGHTSPEED Wireless",
+            "Base Station included",
+            "Bluetooth",
+            "Multi-platform HDMI switching",
+            "Up to 24-hour battery life",
+            "Graphene 40mm drivers"
+          ],
+          "gallery": [
+            "assets/astro-a50x-1.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "sku": "RAM-001",
+          "name": "ADATA XPG Spectrix D50 16GB DDR4",
+          "descKh": "RAM 16GB DDR4 3200MHz RGB, មាន heatsink ដែក សម្រាប់ Desktop",
+          "descEn": "16GB DDR4 3200MHz RGB, Metal Heatsink, Desktop DIMM",
+          "price": 159,
+          "image": "assets/xpg-spectrix-d50-1.webp",
+          "specs": [
+            "16GB DDR4",
+            "3200MHz",
+            "XPG RGB",
+            "Unbuffered DIMM",
+            "Metal heatsink",
+            "Desktop PC compatible"
+          ],
+          "gallery": [
+            "assets/xpg-spectrix-d50-1.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "RAM-002",
+          "name": "ADATA XPG Lancer Blade 16GB DDR5",
+          "descKh": "RAM 16GB DDR5 6000MT/s RGB, ល្បឿនលឿន សម្រាប់ PC ជំនាន់ថ្មី",
+          "descEn": "16GB DDR5 6000MT/s RGB, XMP / EXPO Ready",
+          "price": 275,
+          "image": "assets/xpg-lancer-blade-ddr5-1.webp",
+          "specs": [
+            "16GB DDR5",
+            "6000MT/s",
+            "RGB lighting",
+            "XMP 3.0 and EXPO compatible",
+            "Low-profile design",
+            "Desktop PC compatible"
+          ],
+          "gallery": [
+            "assets/xpg-lancer-blade-ddr5-1.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "RAM-003",
+          "name": "Kingston 8GB DDR4",
+          "descKh": "RAM 8GB DDR4 3200MT/s, 1.2V, ប្រើសម្រាប់កុំព្យូទ័រ",
+          "descEn": "8GB DDR4 3200MT/s, 1.2V, Desktop / Laptop",
+          "price": 71,
+          "image": "assets/kingston-8gb-ddr4-1.webp",
+          "specs": [
+            "8GB DDR4",
+            "3200MT/s",
+            "1.2V"
+          ],
+          "gallery": [
+            "assets/kingston-8gb-ddr4-1.webp",
+            "assets/kingston-8gb-ddr4-2.webp",
+            "assets/kingston-8gb-ddr4-3.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "RAM-004",
+          "name": "ADATA XPG Spectrix D35G 16GB DDR4",
+          "descKh": "RAM 16GB DDR4 3200MHz RGB, ទម្រង់ទាប សម្រាប់កុំព្យូទ័រហ្គេម",
+          "descEn": "16GB DDR4 3200MHz RGB, Low-Profile, XMP 2.0",
+          "price": 119,
+          "image": "assets/xpg-spectrix-d35g-1.webp",
+          "specs": [
+            "16GB DDR4",
+            "3200MHz",
+            "Low-Profile RGB"
+          ],
+          "gallery": [
+            "assets/xpg-spectrix-d35g-1.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "Storage",
+      "items": [
+        {
+          "sku": "SSD-001",
+          "name": "Kingston NV2 512GB",
+          "descKh": "NVMe SSD លឿន",
+          "descEn": "Fast NVMe SSD",
+          "price": 38,
+          "image": "assets/kingston-nv2-512gb.webp",
+          "specs": [
+            "512GB",
+            "PCIe NVMe M.2",
+            "Fast boot and loading",
+            "PCIe 4.0 interface",
+            "Suitable for laptops and desktops"
+          ],
+          "gallery": [
+            "assets/kingston-nv2-512gb.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "sku": "CPU-001",
+          "name": "Intel Core i5",
+          "descKh": "CPU សម្រាប់ PC",
+          "descEn": "Desktop processor",
+          "price": 130,
+          "image": "assets/intel_core_i5_14gen.webp",
+          "specs": [
+            "12th generation",
+            "Desktop processor",
+            "Integrated graphics available",
+            "LGA1700 socket",
+            "Supports DDR4 and DDR5"
+          ],
+          "gallery": [
+            "assets/intel_core_i5_14gen.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "sku": "GPU-002",
+          "name": "ASUS ROG Strix GeForce RTX 5070 12GB OC Edition",
+          "descKh": "GPU សម្រាប់ Gaming និង AI",
+          "descEn": "OC gaming graphics card with triple-fan cooling",
+          "price": 1039.99,
+          "image": "assets/rog-strix-rtx-5070-oc.webp",
+          "specs": [
+            "12GB GDDR7 (192-bit, 28 Gbps)",
+            "Boost clock up to 2685 MHz (OC mode) / 2655 MHz (Default)",
+            "6144 CUDA cores, PCIe 5.0, DLSS 4 / 4.5",
+            "3.2-slot triple-fan cooler, 750W recommended PSU"
+          ],
+          "gallery": [
+            "assets/rog-strix-rtx-5070-oc.webp"
+          ],
+          "condition": "new",
+          "updatedAt": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "Services",
+      "items": [
+        {
+          "sku": "SV-001",
+          "name": "Cleaning",
+          "nameKh": "សម្អាត PC",
+          "descKh": "សម្អាតធូលី PC",
+          "descEn": "PC dust cleaning",
+          "price": 10,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Dust and fan cleaning",
+            "Fresh thermal paste",
+            "About 1 hour"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-23"
+        },
+        {
+          "sku": "SV-002",
+          "name": "Windows Installation",
+          "nameKh": "ដំឡើង Windows",
+          "descKh": "ដំឡើង Windows និង Driver",
+          "descEn": "Windows and driver installation",
+          "price": 5,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Windows installation",
+            "Essential drivers",
+            "Basic software setup"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-003",
+          "name": "Hardware Diagnosis",
+          "nameKh": "ស្វែងរកបញ្ហាហាដវែរ",
+          "descKh": "ស្វែងរកបញ្ហាហាដវែរ",
+          "descEn": "PC and laptop hardware diagnosis",
+          "price": 2.5,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Basic hardware testing",
+            "Fault identification",
+            "Repair recommendation"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-005",
+          "name": "PC or Laptop Upgrade",
+          "nameKh": "Upgrade PC ឬ Laptop",
+          "descKh": "ដំឡើង Upgrade PC ឬ Laptop",
+          "descEn": "PC or laptop upgrade installation",
+          "price": 5,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Parts compatibility check",
+            "Hardware installation",
+            "Post-installation testing"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-006",
+          "name": "Virus and Malware Removal",
+          "nameKh": "លុប Virus និង Malware",
+          "descKh": "ជួសជុល និងលុប Virus",
+          "descEn": "Virus and malware removal",
+          "price": 5,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Malware scan",
+            "Virus and suspicious app removal",
+            "Security software setup"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-007",
+          "name": "Data Backup",
+          "nameKh": "បម្រុងទុកទិន្នន័យ",
+          "descKh": "ថតទុក និងបម្រុងទិន្នន័យ",
+          "descEn": "Personal data backup",
+          "price": 5,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Personal file backup",
+            "Data verification",
+            "Customer storage device required"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-008",
+          "name": "Data Recovery",
+          "nameKh": "សង្គ្រោះទិន្នន័យ",
+          "descKh": "សង្គ្រោះឯកសារ និងទិន្នន័យ",
+          "descEn": "Recover lost or deleted data",
+          "price": 10,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Deleted file recovery",
+            "Hard drive and SSD diagnosis",
+            "Recovery success depends on damage"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-009",
+          "name": "PC Assembly",
+          "nameKh": "ដំឡើងកុំព្យូទ័រ",
+          "descKh": "ប្រមូលផ្ដុំ និងតេស្ត PC",
+          "descEn": "Desktop assembly and testing",
+          "price": 10,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Parts assembly",
+            "BIOS and power testing",
+            "Basic driver setup"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-010",
+          "name": "BIOS and Firmware Service",
+          "nameKh": "ជួសជុល BIOS និង Firmware",
+          "descKh": "ធ្វើបច្ចុប្បន្នភាព និងស្តារប្រព័ន្ធ BIOS",
+          "descEn": "BIOS update and firmware recovery",
+          "price": 5,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "BIOS configuration",
+            "Firmware update",
+            "Boot problem diagnosis"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-011",
+          "name": "Software Troubleshooting",
+          "nameKh": "ជួសជុល Software",
+          "descKh": "ស្វែងរក និងជួសជុលបញ្ហាកម្មវិធី",
+          "descEn": "Operating system and software troubleshooting",
+          "price": 2.5,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Application error diagnosis",
+            "System settings repair",
+            "Software reinstallation"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-012",
+          "name": "Network and Wi-Fi Setup",
+          "nameKh": "ដំឡើង Network និង Wi-Fi",
+          "descKh": "ដំឡើងអ៊ីនធឺណិត និង Wi-Fi",
+          "descEn": "Network and wireless setup",
+          "price": 10,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Wi-Fi and router setup",
+            "Network adapter troubleshooting",
+            "Internet connection testing"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-013",
+          "name": "Laptop Fan and Cooling Repair",
+          "nameKh": "ជួសជុល Fan និង Cooling Laptop",
+          "descKh": "ជួសជុលការកក់ និងត្រជាក់ Laptop",
+          "descEn": "Laptop fan and cooling system repair",
+          "price": 15,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Fan cleaning or replacement",
+            "Cooling problem diagnosis",
+            "Temperature testing"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-014",
+          "name": "Laptop Screen Replacement",
+          "nameKh": "ប្តូរអេក្រង់ Laptop",
+          "descKh": "ជួសជុល និងប្តូរអេក្រង់ Laptop",
+          "descEn": "Laptop screen replacement",
+          "price": "",
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Screen size and model matching",
+            "Old screen removal",
+            "Display and cable testing"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-015",
+          "name": "Laptop Battery Replacement",
+          "nameKh": "ប្តូរថ្ម Laptop",
+          "descKh": "ជួសជុល និងប្តូរថ្ម Laptop",
+          "descEn": "Laptop battery replacement",
+          "price": "",
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Battery compatibility check",
+            "Safe battery installation",
+            "Charging and health test"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-016",
+          "name": "Keyboard and Touchpad Repair",
+          "nameKh": "ជួសជុល Keyboard និង Touchpad",
+          "descKh": "ជួសជុលចំណុចបញ្ចូល Laptop",
+          "descEn": "Laptop keyboard and touchpad repair",
+          "price": "",
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Keyboard or touchpad diagnosis",
+            "Cleaning or replacement",
+            "Input device testing"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-017",
+          "name": "Liquid Damage Cleaning",
+          "nameKh": "សម្អាត PC ឬ Laptop ពីភាពសើម",
+          "descKh": "សម្អាត និងជួសជុលបន្ទាប់ពីបង់ទឹក",
+          "descEn": "Liquid spill cleaning and diagnosis",
+          "price": 10,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Power-off safety inspection",
+            "Liquid damage cleaning",
+            "Component testing"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        },
+        {
+          "sku": "SV-018",
+          "name": "Printer and Peripheral Setup",
+          "nameKh": "ដំឡើង Printer និងឧបករណ៍",
+          "descKh": "ដំឡើង និងភ្ជាប់ Printer",
+          "descEn": "Printer and peripheral setup",
+          "price": 10,
+          "image": "assets/repair-1.webp",
+          "specs": [
+            "Printer and driver setup",
+            "USB or network connection",
+            "Basic printing test"
+          ],
+          "gallery": [
+            "assets/repair-1.webp"
+          ],
+          "updatedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
