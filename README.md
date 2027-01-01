@@ -6,13 +6,15 @@
 
 [![Laravel CI](https://github.com/Vat-Bros/ntc_computer_shop_laravel/actions/workflows/laravel.yml/badge.svg)](https://github.com/Vat-Bros/ntc_computer_shop_laravel/actions/workflows/laravel.yml)
 ![Laravel 13](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
+![Inertia.js 3](https://img.shields.io/badge/Inertia.js-3-9553E9?logo=inertia&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777BB4?logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-20.19%2B%20or%2022.12%2B-339933?logo=nodedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 
 </div>
 
-NTC Computer Shop is a responsive, bilingual storefront built with Laravel and Blade. Its catalog and PC build data are maintained in JSON, with Vite powering the frontend assets.
+NTC Computer Shop is a responsive, bilingual storefront built with Laravel, Inertia.js, and React. Its catalog is stored in MySQL, with Vite powering the frontend assets.
 
 ## 🧭 Contents
 
@@ -39,10 +41,12 @@ NTC Computer Shop is a responsive, bilingual storefront built with Laravel and B
 flowchart LR
     Visitor --> Route["Laravel route"]
     Route --> Controller["StorefrontController"]
-    Controller --> Data["storefront-data.json"]
-    Controller --> Blade["Blade storefront"]
-    Assets["Vite CSS and JavaScript"] --> Blade
-    Data --> Browser["Interactive catalog"]
+    Controller --> Database["MySQL catalog"]
+    Controller --> Inertia["Inertia response"]
+    Database -. initial import .-> Data["storefront-data.json"]
+    Inertia --> React["React storefront"]
+    Assets["Vite CSS and JavaScript"] --> React
+    React --> Browser["Interactive catalog"]
 ```
 
 ## 🧰 Tech stack
@@ -50,7 +54,7 @@ flowchart LR
 | Layer | Technology |
 | --- | --- |
 | Application | Laravel 13, PHP 8.4+ |
-| Views | Blade |
+| UI | Inertia.js 3, React 19 |
 | Frontend | JavaScript, CSS, Vite 8 |
 | Database | MySQL |
 
@@ -88,10 +92,10 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Apply migrations:
+Create the Laravel tables and import the initial storefront catalog into MySQL:
 
 ```sh
-php artisan migrate
+php artisan migrate --seed
 ```
 
 ### Run locally
@@ -120,17 +124,20 @@ The [Laravel CI workflow](https://github.com/Vat-Bros/ntc_computer_shop_laravel/
 
 ## 🗂️ Catalog data
 
-Product and PC build content lives in [`resources/data/storefront-data.json`](resources/data/storefront-data.json). The frontend imports this file through Vite. Update the JSON to change catalog content, then run `npm run build` to generate production assets.
+The storefront reads its product, language, and PC build data from the `storefront_catalogs` MySQL table. On first setup, `StorefrontCatalogSeeder` imports the initial catalog from [`resources/data/storefront-data.json`](resources/data/storefront-data.json) into a MySQL JSON column. The JSON file is kept as the initial seed source; once the database row exists, running the seeder again leaves the database catalog unchanged.
 
 ## 📁 Project structure
 
 | Path | Description |
 | --- | --- |
 | `routes/web.php` | Web routes |
-| `app/Http/Controllers/StorefrontController.php` | Loads catalog data and prepares category information |
-| `resources/views/storefront/` | Storefront page and Blade sections |
-| `resources/data/storefront-data.json` | Product and PC build catalog |
-| `resources/js/storefront.js` | Storefront interactions |
+| `app/Http/Controllers/StorefrontController.php` | Loads the MySQL catalog and prepares category information |
+| `resources/js/Pages/Storefront.jsx` | Inertia React storefront page |
+| `resources/js/app.jsx` | Inertia React application entry point |
+| `resources/views/layouts/app.blade.php` | Inertia root HTML document |
+| `resources/data/storefront-data.json` | Initial catalog data imported by the seeder |
+| `database/seeders/StorefrontCatalogSeeder.php` | Imports initial catalog data into MySQL |
+| `resources/js/storefront.js` | Existing catalog interactions initialized by the React page |
 | `resources/css/global.css` | Storefront styles |
 
 ## 🌍 Deployment
@@ -147,10 +154,10 @@ This project requires hosting that supports PHP and Laravel. It is not a static 
    npm run build
    ```
 
-4. Run database migrations as part of your deployment process:
+4. Run migrations and seed the catalog if it has not yet been imported:
 
    ```sh
-   php artisan migrate --force
+   php artisan migrate --force --seed
    ```
 
 The GitHub Actions workflow verifies builds and tests; it does not deploy the application.

@@ -13,9 +13,11 @@
     <meta property="og:url" content="{{ url('/') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Noto+Sans+Khmer:wght@400;600;800&display=swap" rel="stylesheet">
-    @vite(['resources/css/global.css', 'resources/js/storefront.js'])
+    @inertiaHead
+    @viteReactRefresh
+    @vite(['resources/css/global.css', 'resources/js/app.jsx'])
 </head>
 <body>
-    @yield('content')
+    @inertia
 </body>
 </html>

@@ -2,19 +2,25 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Contracts\View\View;
-use Illuminate\Support\Facades\File;
+use App\Models\StorefrontCatalog;
+use Inertia\Inertia;
+use Inertia\Response;
+use RuntimeException;
 use UnexpectedValueException;
 
 class StorefrontController extends Controller
 {
-    public function __invoke(): View
+    public function __invoke(): Response
     {
-        $catalog = json_decode(
-            File::get(resource_path('data/storefront-data.json')),
-            true,
-            flags: JSON_THROW_ON_ERROR,
-        )['CATALOG'];
+        $storefrontData = StorefrontCatalog::query()->find(1)?->payload;
+
+        if ($storefrontData === null) {
+            throw new RuntimeException(
+                'The storefront catalog is missing. Run "php artisan db:seed --class=StorefrontCatalogSeeder".',
+            );
+        }
+
+        $catalog = $storefrontData['CATALOG'];
 
         $categories = [];
 
@@ -45,6 +51,9 @@ class StorefrontController extends Controller
             ];
         }
 
-        return view('storefront.index', ['categories' => $categories]);
+        return Inertia::render('Storefront', [
+            'categories' => $categories,
+            'storefrontData' => $storefrontData,
+        ]);
     }
 }

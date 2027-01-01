@@ -1,3 +1,0 @@
-<footer>
-    <div class="wrap"><span data-i="foot"></span></div>
-</footer>
