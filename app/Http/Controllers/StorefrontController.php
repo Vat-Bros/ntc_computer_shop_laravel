@@ -3,15 +3,20 @@
 namespace App\Http\Controllers;
 
 use App\Support\StorefrontCatalogData;
-use Inertia\Inertia;
-use Inertia\Response;
+use App\Support\StorefrontCategorySummaries;
+use Illuminate\Contracts\View\View;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 use RuntimeException;
-use UnexpectedValueException;
 
 class StorefrontController extends Controller
 {
-    public function __invoke(StorefrontCatalogData $catalogData): Response
-    {
+    public function __invoke(
+        Request $request,
+        StorefrontCatalogData $catalogData,
+        StorefrontCategorySummaries $categorySummaries,
+    ): View|JsonResponse {
         $storefrontData = $catalogData->toArray();
 
         if ($storefrontData['CATALOG'] === []) {
@@ -20,40 +25,24 @@ class StorefrontController extends Controller
             );
         }
 
-        $catalog = $storefrontData['CATALOG'];
+        $appData = [
+            'categories' => $categorySummaries->fromCatalog($storefrontData['CATALOG']),
+            'storefrontData' => $storefrontData,
+            'assetBaseUrl' => url('/'),
+            'insertCategories' => DB::table('product_categories')
+                ->orderBy('display_order')
+                ->get(['id', 'category_name'])
+                ->map(fn ($category) => [
+                    'id' => $category->id,
+                    'name' => $category->category_name,
+                ])
+                ->values(),
+        ];
 
-        $categories = [];
-
-        foreach ($catalog as $index => $category) {
-            $prices = [];
-
-            foreach ($category['items'] as $product) {
-                foreach ($product['variants'] ?? [$product] as $offer) {
-                    if (isset($offer['price']) && is_numeric($offer['price'])) {
-                        $price = (float) $offer['price'];
-
-                        if (is_finite($price) && $price >= 0) {
-                            $prices[] = $price;
-                        }
-                    }
-                }
-            }
-
-            if ($prices === []) {
-                throw new UnexpectedValueException("Category {$index} has no valid product prices.");
-            }
-
-            $categories[] = [
-                'nameKey' => 'n'.($index + 1),
-                'descriptionKey' => 'd'.($index + 1),
-                'image' => $category['items'][0]['image'],
-                'price' => min($prices),
-            ];
+        if ($request->expectsJson()) {
+            return response()->json($appData);
         }
 
-        return Inertia::render('Storefront', [
-            'categories' => $categories,
-            'storefrontData' => $storefrontData,
-        ]);
+        return view('layouts.app', ['appData' => $appData]);
     }
 }

@@ -13,11 +13,12 @@
     <meta property="og:url" content="{{ url('/') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Noto+Sans+Khmer:wght@400;600;800&display=swap" rel="stylesheet">
-    @inertiaHead
+    <meta name="csrf-token" content="{{ csrf_token() }}">
     @viteReactRefresh
-    @vite(['resources/css/global.css', 'resources/js/app.jsx'])
+    @vite(['resources/css/global.css', 'resources/js/app.tsx'])
 </head>
 <body>
-    @inertia
+    <div id="app"></div>
+    <script id="app-data" type="application/json">@json($appData)</script>
 </body>
 </html>

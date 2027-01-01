@@ -104,7 +104,7 @@ php artisan migrate --seed
 php artisan serve
 ```
 
-Visit the URL printed by Artisan, usually `http://127.0.0.1:8000`. For frontend hot reload, run `npm run dev` in a second terminal.
+Visit the URL printed by Artisan, usually `http://127.0.0.1:8000`. For frontend hot reload, run `npm run dev` in a second terminal. The storefront and product insert form are views inside the same React SPA at `/`.
 
 ## 🧪 Tests and builds
 
@@ -132,12 +132,11 @@ The storefront reads catalog data from normalized MySQL tables: `products`, `pro
 | --- | --- |
 | `routes/web.php` | Web routes |
 | `app/Http/Controllers/StorefrontController.php` | Loads the MySQL catalog and prepares category information |
-| `resources/js/Pages/Storefront.jsx` | Inertia React storefront page |
-| `resources/js/app.jsx` | Inertia React application entry point |
-| `resources/views/layouts/app.blade.php` | Inertia root HTML document |
+| `resources/js/Pages/Storefront.tsx` | React SPA storefront and view navigation |
+| `resources/js/app.tsx` | React application entry point |
+| `resources/views/layouts/app.blade.php` | Laravel HTML shell and initial SPA data |
 | `resources/data/storefront-data.json` | Initial catalog data imported by the seeder |
 | `database/seeders/StorefrontCatalogSeeder.php` | Imports initial catalog data into MySQL |
-| `resources/js/storefront.js` | Existing catalog interactions initialized by the React page |
 | `resources/css/global.css` | Storefront styles |
 
 ## 🌍 Deployment

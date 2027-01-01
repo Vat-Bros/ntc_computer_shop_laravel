@@ -9,23 +9,36 @@ class StorefrontCatalogData
 {
     public function toArray(): array
     {
+        return [
+            'T' => $this->translations(),
+            'D' => $this->builds(),
+            'CATALOG' => $this->catalog(),
+        ];
+    }
+
+    private function translations(): array
+    {
         $translations = [];
 
         foreach (DB::table('storefront_translations')->get() as $translation) {
             $translations[$translation->locale][$translation->translation_key] = $translation->value;
         }
 
+        return $translations;
+    }
+
+    private function builds(): array
+    {
         $builds = [];
+        $parts = DB::table('pc_build_parts')
+            ->orderBy('display_order')
+            ->get()
+            ->groupBy('pc_build_id');
 
         foreach (DB::table('pc_builds')->orderBy('display_order')->get() as $build) {
-            $parts = DB::table('pc_build_parts')
-                ->where('pc_build_id', $build->id)
-                ->orderBy('display_order')
-                ->get();
-
             $data = [];
 
-            foreach ($parts as $part) {
+            foreach ($parts->get($build->id, collect()) as $part) {
                 $data[$part->part_key] = $part->value;
             }
 
@@ -33,9 +46,14 @@ class StorefrontCatalogData
             $builds[$build->build_key] = $data;
         }
 
+        return $builds;
+    }
+
+    private function catalog(): array
+    {
         $categories = DB::table('product_categories')->orderBy('display_order')->get();
         $products = DB::table('products')->orderBy('display_order')->get()->groupBy('product_category_id');
-        $productTranslations = DB::table('product_translations')->get()->groupBy('product_id');
+        $translations = DB::table('product_translations')->get()->groupBy('product_id');
         $variants = DB::table('product_variants')->orderBy('display_order')->get()->groupBy('product_id');
         $specifications = DB::table('product_specifications')->orderBy('display_order')->get()->groupBy('product_id');
         $images = DB::table('product_gallery_images')->orderBy('display_order')->get()->groupBy('product_id');
@@ -45,60 +63,13 @@ class StorefrontCatalogData
             $items = [];
 
             foreach ($products->get($category->id, collect()) as $product) {
-                $item = [
-                    'price' => $product->price === null ? '' : $this->number($product->price),
-                    'image' => $product->image,
-                ];
-
-                if ($product->sku !== null) {
-                    $item['sku'] = $product->sku;
-                }
-
-                foreach ($productTranslations->get($product->id, collect()) as $translation) {
-                    if ($translation->locale === 'en') {
-                        if ($translation->name !== null) {
-                            $item['name'] = $translation->name;
-                        }
-
-                        if ($translation->description !== null) {
-                            $item['descEn'] = $translation->description;
-                        }
-                    } elseif ($translation->locale === 'km') {
-                        if ($translation->name !== null) {
-                            $item['nameKh'] = $translation->name;
-                        }
-
-                        if ($translation->description !== null) {
-                            $item['descKh'] = $translation->description;
-                        }
-                    }
-                }
-
-                if ($product->condition !== null) {
-                    $item['condition'] = $product->condition;
-                }
-
-                if ($product->catalog_updated_on !== null) {
-                    $item['updatedAt'] = $product->catalog_updated_on;
-                }
-
-                if ($product->has_variants) {
-                    $item['variants'] = $this->variants($variants->get($product->id, collect()));
-                }
-
-                if ($product->has_specs) {
-                    $item['specs'] = $specifications->get($product->id, collect())
-                        ->pluck('specification')
-                        ->all();
-                }
-
-                if ($product->has_gallery) {
-                    $item['gallery'] = $images->get($product->id, collect())
-                        ->pluck('image')
-                        ->all();
-                }
-
-                $items[] = $item;
+                $items[] = $this->product(
+                    $product,
+                    $translations->get($product->id, collect()),
+                    $variants->get($product->id, collect()),
+                    $specifications->get($product->id, collect()),
+                    $images->get($product->id, collect()),
+                );
             }
 
             $catalog[] = [
@@ -107,11 +78,63 @@ class StorefrontCatalogData
             ];
         }
 
-        return [
-            'T' => $translations,
-            'D' => $builds,
-            'CATALOG' => $catalog,
+        return $catalog;
+    }
+
+    private function product(
+        object $product,
+        Collection $translations,
+        Collection $variants,
+        Collection $specifications,
+        Collection $images,
+    ): array {
+        $item = [
+            'price' => $product->price === null ? '' : $this->number($product->price),
+            'image' => $product->image,
         ];
+
+        if ($product->sku !== null) {
+            $item['sku'] = $product->sku;
+        }
+
+        foreach ($translations as $translation) {
+            $nameKey = $translation->locale === 'en' ? 'name' : 'nameKh';
+            $descriptionKey = $translation->locale === 'en' ? 'descEn' : 'descKh';
+
+            if (! in_array($translation->locale, ['en', 'km'], true)) {
+                continue;
+            }
+
+            if ($translation->name !== null) {
+                $item[$nameKey] = $translation->name;
+            }
+
+            if ($translation->description !== null) {
+                $item[$descriptionKey] = $translation->description;
+            }
+        }
+
+        if ($product->condition !== null) {
+            $item['condition'] = $product->condition;
+        }
+
+        if ($product->catalog_updated_on !== null) {
+            $item['updatedAt'] = $product->catalog_updated_on;
+        }
+
+        if ($product->has_variants) {
+            $item['variants'] = $this->variants($variants);
+        }
+
+        if ($product->has_specs) {
+            $item['specs'] = $specifications->pluck('specification')->all();
+        }
+
+        if ($product->has_gallery) {
+            $item['gallery'] = $images->pluck('image')->all();
+        }
+
+        return $item;
     }
 
     private function variants(Collection $rows): array

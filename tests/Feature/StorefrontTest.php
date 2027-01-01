@@ -6,7 +6,6 @@ use App\Support\StorefrontCatalogData;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
-use Inertia\Testing\AssertableInertia as Assert;
 use Tests\TestCase;
 
 class StorefrontTest extends TestCase
@@ -22,13 +21,19 @@ class StorefrontTest extends TestCase
             ->where('translation_key', 'title')
             ->update(['value' => 'Catalog loaded from MySQL']);
 
-        $this->get('/')
-            ->assertOk()
-            ->assertInertia(fn (Assert $page) => $page
-                ->component('Storefront')
-                ->where('storefrontData.T.km.title', 'Catalog loaded from MySQL')
-                ->where('storefrontData.D.gaming.t', 720)
-                ->has('categories', 9));
+        $response = $this->get('/');
+        $response->assertOk()->assertViewIs('layouts.app');
+
+        $appData = $response->viewData('appData');
+        $this->assertSame('Catalog loaded from MySQL', $appData['storefrontData']['T']['km']['title']);
+        $this->assertSame(720, $appData['storefrontData']['D']['gaming']['t']);
+        $this->assertCount(9, $appData['categories']);
+        $this->assertNotEmpty($appData['insertCategories']);
+    }
+
+    public function test_the_insert_screen_does_not_have_a_separate_route(): void
+    {
+        $this->get('/insert')->assertNotFound();
     }
 
     public function test_the_catalog_is_seeded_into_normalized_product_tables(): void
