@@ -1,29 +1,38 @@
 # NTC Computer Shop
 
-The NTC Computer storefront is a Laravel application with a Blade-rendered homepage. Product and PC build information is stored in `resources/data/storefront-data.json`; the JavaScript provides bilingual text, catalog search, product galleries, and PC build selection.
+A Laravel-powered storefront for NTC Computer Shop. The homepage is rendered with Blade, while the catalog interactions and styling are bundled with Vite.
+
+## Features
+
+- Product catalog and PC build information from a JSON data file
+- Bilingual storefront content
+- Catalog search, product galleries, and PC build selection
+- Responsive storefront sections for products, store information, and contact details
 
 ## Requirements
 
-- PHP 8.4.1 or newer with the `fileinfo` and `pdo_mysql` extensions
+- PHP 8.4.1 or later, with the `fileinfo` and `pdo_mysql` extensions
 - Composer
-- Node.js 20.19+ or 22.12+ and npm
+- Node.js 20.19+ or 22.12+, with npm
+- MySQL
 
-## Run locally
+## Set up locally
+
+Install the PHP and JavaScript dependencies, create your local environment file, and generate an application key:
 
 ```sh
 composer install
 cp .env.example .env
 php artisan key:generate
-npm install
+npm ci
 npm run build
-php artisan serve
 ```
 
-Open the URL printed by `php artisan serve`. For frontend development with hot reload, run `npm run dev` in a second terminal.
+In PowerShell, `cp` also works as an alias for `Copy-Item`.
 
-## MySQL setup
+### Configure the database
 
-The application uses MySQL by default. Create a database named `ntc_computer_shop`, then update `.env` with the MySQL host, port, username, and password if they differ from the defaults:
+Create a MySQL database named `ntc_computer_shop`. Update these values in `.env` if your local MySQL settings differ:
 
 ```env
 DB_CONNECTION=mysql
@@ -34,18 +43,49 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Run the migrations after configuring MySQL:
+Run the database migrations:
 
 ```sh
 php artisan migrate
 ```
 
-The app is served by Laravel and requires PHP hosting; GitHub Pages static deployment is no longer used.
+### Start the app
+
+```sh
+php artisan serve
+```
+
+Open the local URL printed by Artisan, usually `http://127.0.0.1:8000`. To work on the frontend with Vite hot reload, run this in a second terminal:
+
+```sh
+npm run dev
+```
+
+## Tests and assets
+
+Run the Laravel test suite with:
+
+```sh
+composer test
+```
+
+Build production frontend assets with:
+
+```sh
+npm run build
+```
 
 ## Project structure
 
-- `routes/web.php` maps `/` to the storefront controller.
-- `app/Http/Controllers/StorefrontController.php` loads the catalog and prepares the category cards.
-- `resources/views/storefront/` contains the Blade page and its sections.
-- `resources/data/storefront-data.json` is the product/build catalog.
-- `resources/js/storefront.js` and `resources/css/global.css` contain the storefront behavior and styles.
+| Path | Purpose |
+| --- | --- |
+| `routes/web.php` | Web routes |
+| `app/Http/Controllers/StorefrontController.php` | Loads the catalog and prepares storefront category data |
+| `resources/views/storefront/` | Blade storefront page and sections |
+| `resources/data/storefront-data.json` | Product and PC build catalog |
+| `resources/js/storefront.js` | Storefront interactions |
+| `resources/css/global.css` | Storefront styles |
+
+## Deployment
+
+This is a Laravel application and needs hosting that supports PHP; it is not a static GitHub Pages site. The GitHub Actions workflow runs the frontend build and Laravel tests on pushes and pull requests to `main`.
